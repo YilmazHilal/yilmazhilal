@@ -27,12 +27,13 @@ All project data is synthetic. No employer or customer data is used.
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-555555)
-![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?logo=duckdb&logoColor=black)
-![OR-Tools](https://img.shields.io/badge/OR--Tools-4285F4?logo=google&logoColor=white)
-![SimPy](https://img.shields.io/badge/SimPy-555555)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![MTM-UAS](https://img.shields.io/badge/MTM--UAS-certified-2E7D32)
 ![SAP PP/MM](https://img.shields.io/badge/SAP-PP%20%2F%20MM%20reporting-0FAAFF?logo=sap&logoColor=white)
+![SPC / PFMEA](https://img.shields.io/badge/SPC%20%2F%20PFMEA-555555)
+![8D](https://img.shields.io/badge/8D-555555)
+![Control Plan](https://img.shields.io/badge/Control%20Plan-555555)
+![Lean / process improvement](https://img.shields.io/badge/Lean%20%2F%20process%20improvement-555555)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?logo=claude&logoColor=white)
 
 ## Contact
 
