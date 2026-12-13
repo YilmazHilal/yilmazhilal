@@ -24,7 +24,6 @@ All project data is synthetic. No employer or customer data is used.
 ## Skills
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-555555)
 ![MTM-UAS](https://img.shields.io/badge/MTM--UAS-certified-2E7D32)
@@ -34,6 +33,11 @@ All project data is synthetic. No employer or customer data is used.
 ![Control Plan](https://img.shields.io/badge/Control%20Plan-555555)
 ![Lean / process improvement](https://img.shields.io/badge/Lean%20%2F%20process%20improvement-555555)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?logo=claude&logoColor=white)
+![Work measurement / time study](https://img.shields.io/badge/Work%20measurement%20%2F%20time%20study-555555)
+![Line balancing](https://img.shields.io/badge/Line%20balancing-555555)
+![OEE / KPI systems](https://img.shields.io/badge/OEE%20%2F%20KPI%20systems-555555)
+![MES](https://img.shields.io/badge/MES-555555)
+![DFM / DFA](https://img.shields.io/badge/DFM%20%2F%20DFA-555555)
 
 ## Contact
 
